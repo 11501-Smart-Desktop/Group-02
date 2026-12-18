@@ -57,6 +57,7 @@
     <Compile Include="Features\Group10\UC_Group10.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Include="Features\Group2\DataHandler.cs" />
     <Compile Include="Features\Group2\IDataHandler.cs" />
     <Compile Include="Features\Group2\Model.cs" />
     <Compile Include="Features\Group2\UC_Group2.cs">
